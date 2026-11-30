@@ -28,7 +28,7 @@ window.KPI_DATA = {
     { mes: "2026-08", hot: 372, spot: 1818, media: 70.6 },
     { mes: "2026-09", hot: 191, spot: 1153, media: 43.4 },
     { mes: "2026-10", hot: 247, spot: 1813, media: 66.5 },
-    { mes: "2026-11", hot: 251, spot: 1306, media: 24.4 }
+    { mes: "2026-11", hot: 251, spot: 1306, media: 51.9 }
   ],
 
   // Contagem de hoje. Só aparece se "data" for o dia atual;
