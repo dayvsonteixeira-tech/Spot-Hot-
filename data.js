@@ -20,7 +20,7 @@
 
 window.KPI_DATA = {
   titulo: "KPI mensal Hot & Spot",
-  atualizadoEm: "26/11/2026",
+  atualizadoEm: "30/11/2026",
 
   meses: [
     { mes: "2026-06", hot: 272, spot: 1068, media: 44.7 },
@@ -33,5 +33,5 @@ window.KPI_DATA = {
 
   // Contagem de hoje. Só aparece se "data" for o dia atual;
   // em qualquer outro dia o painel mostra 0 (zera sozinho à meia-noite).
-  hoje: { data: "26/11/2026", hot: 13, spot: 75 }
+  hoje: { data: "30/11/2026", hot: 13, spot: 75 }
 };
